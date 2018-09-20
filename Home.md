@@ -16,20 +16,25 @@ At least 3 techniques were used for this project. First of all, the template tec
 ## <a id="run">Running the Program</a>
 
 First off, you can create nodes.
+
 ![1](https://user-images.githubusercontent.com/37888675/45828289-2e3b8800-bcc6-11e8-9997-4380e9e08227.png)
 
 
 You can also create edges.
+
 ![2](https://user-images.githubusercontent.com/37888675/45828341-4f03dd80-bcc6-11e8-820c-0668ed2058c8.png)
 
 
 Then, you can add edges and nodes to the graph. You can list, remove and see if there are duplicates in the lists.
+
 ![3](https://user-images.githubusercontent.com/37888675/45828433-84103000-bcc6-11e8-81ad-a22d6e6469c7.png)
 
 
 Next, graphs can be Directed. The path can be shown directly on the next picture.
+
 ![4](https://user-images.githubusercontent.com/37888675/45828489-a30ec200-bcc6-11e8-89cd-8cfe6b40abab.png)
 
 
 Finally, graphs can also be Undirected. 
+
 ![5](https://user-images.githubusercontent.com/37888675/45828520-b883ec00-bcc6-11e8-8764-66b4065222db.png)
